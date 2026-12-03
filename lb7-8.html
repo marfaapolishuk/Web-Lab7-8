@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Тортики & Тістечка</title>
+</head>
+<body>
+
+    <div class="page">
+        <div class="header">
+            <h1>
+                Тортики <span class="ampersand">&amp;</span> Тістечка
+            </h1>
+        </div>
+
+        <div class="catalog-layout">
+
+            <input type="radio" name="category" id="filter-cake">
+            <input type="radio" name="category" id="filter-pie">
+            <input type="radio" name="category" id="filter-roll">
+            <input type="radio" name="category" id="filter-pastry">
+            <input type="radio" name="category" id="filter-baking">
+            <input type="radio" name="category" id="filter-all" checked>
+
+            <div class="filters">
+
+                <div class="calorie-filter">
+
+                    <p class="filter-title">Калорії у порції</p>
+
+                    <div class="calorie-slider">
+                        <div class="slider-line"></div>
+                        <div class="slider-point point-left"></div>
+                        <div class="slider-point point-right"></div>
+                    </div>
+
+                    <p class="calorie-value">Від 0 до 400 кКал</p>
+
+                </div>
+
+                <div class="filter-options">
+
+                    <label for="filter-cake">Торт</label>
+
+                    <label for="filter-pie">Пиріг</label>
+
+                    <label for="filter-roll">Рулет</label>
+
+                    <label for="filter-pastry">Тістечко</label>
+
+                    <label for="filter-baking">Випічка</label>
+
+                    <label for="filter-all">Скинути фільтр</label>
+
+                </div>
+
+            </div>
+
+            <div class="products">
+
+                <div class="product-card" data-category="cake">
+
+                    <div class="product-info">
+
+                        <img src="медовик.jpg" alt="Медовик">
+
+                        <div class="product-title">
+                            <span>Торт:</span>
+                            <b>Медовик</b>
+                        </div>
+
+                    </div>
+
+                    <div class="product-calories">
+                        Калорій у порції 450 кКал
+                    </div>
+
+                </div>
+
+                <div class="product-card" data-category="cake">
+
+                    <div class="product-info">
+
+                        <img src="чорнийліс.jpg" alt="Чорний ліс">
+
+                        <div class="product-title">
+                            <span>Торт:</span>
+                            <b>Чорний ліс</b>
+                        </div>
+
+                    </div>
+
+                    <div class="product-calories">
+                        Калорій у порції 420 кКал
+                    </div>
+
+                </div>
+
+                <div class="product-card" data-category="cake">
+
+                    <div class="product-info">
+
+                        <img src="тришоколади.jpg" alt="Торт Три шоколади">
+
+                        <div class="product-title">
+                            <span>Торт:</span>
+                            <b>Три шоколади</b>
+                        </div>
+
+                    </div>
+
+                    <div class="product-calories">
+                        Калорій у порції 480 кКал
+                    </div>
+
+                </div>
+
+                <div class="product-card" data-category="pie roll">
+
+                    <div class="product-info">
+
+                        <img src="штрудель.jpg" alt="Яблучний штрудель">
+
+                        <div class="product-title">
+                            <span>Рулет (Пиріг):</span>
+                            <b>Яблучний штрудель</b>
+                        </div>
+
+                    </div>
+
+                    <div class="product-calories">
+                        Калорій у порції 280 кКал
+                    </div>
+
+                </div>
+
+                <div class="product-card" data-category="cake pie">
+
+                    <div class="product-info">
+
+                        <img src="чизкейк.jpg" alt="Чизкейк Нью-Йорк">
+
+                        <div class="product-title">
+                            <span>Торт (Пиріг):</span>
+                            <b>Чизкейк Нью-Йорк</b>
+                        </div>
+
+                    </div>
+
+                    <div class="product-calories">
+                        Калорій у порції 390 кКал
+                    </div>
+
+                </div>
+
+                <div class="product-card" data-category="cake">
+
+                    <div class="product-info">
+
+                        <img src="наполеон.jpg" alt="Наполеон">
+
+                        <div class="product-title">
+                            <span>Торт:</span>
+                            <b>Наполеон</b>
+                        </div>
+
+                    </div>
+
+                    <div class="product-calories">
+                        Калорій у порції 520 кКал
+                    </div>
+
+                </div>
+
+                <div class="product-card" data-category="pastry">
+
+                    <div class="product-info">
+
+                        <img src="еклери.jpg" alt="Еклери">
+
+                        <div class="product-title">
+                            <span>Тістечко:</span>
+                            <b>Еклери</b>
+                        </div>
+
+                    </div>
+
+                    <div class="product-calories">
+                        Калорій у порції 300 кКал
+                    </div>
+
+                </div>
+
+                <div class="product-card" data-category="baking">
+
+                    <div class="product-info">
+
+                        <img src="брауні.jpg" alt="Брауні">
+
+                        <div class="product-title">
+                            <span>Випічка:</span>
+                            <b>Брауні</b>
+                        </div>
+
+                    </div>
+
+                    <div class="product-calories">
+                        Калорій у порції 430 кКал
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer">
+
+            <div class="contacts">
+                Контакти:
+                <a href="mailto:tortik@smakota.ua">
+                    &#9993; tortik@smakota.ua
+                </a>
+            </div>
+
+            <div class="copyright">
+                &#169; 2026 Smakota
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

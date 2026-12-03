@@ -1,0 +1,397 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    color: #34495e;
+    background-color: white;
+}
+
+.page {
+    width: 100%;
+    max-width: 1200px;
+    padding: 10px;
+    border: 1px solid #d5dce0;
+}
+
+.header {
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 30px;
+    font-weight: normal;
+    margin: 5px 0 15px;
+}
+
+.ampersand {
+    color: crimson;
+    font-weight: bold;
+}
+
+.catalog-layout input[type="radio"] {
+    display: none;
+}
+
+.filters {
+    width: 100%;
+}
+
+.calorie-filter {
+    display: none;
+}
+
+.filter-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px 10px;
+    margin-bottom: 10px;
+}
+
+.filter-options label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 7px;
+    background-color: #eef0f1;
+    border: 1px solid #dce0e3;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#filter-cake:checked ~ .filters label[for="filter-cake"],
+#filter-pie:checked ~ .filters label[for="filter-pie"],
+#filter-roll:checked ~ .filters label[for="filter-roll"],
+#filter-pastry:checked ~ .filters label[for="filter-pastry"],
+#filter-baking:checked ~ .filters label[for="filter-baking"] {
+    background-color: #dce1e5;
+    border-color: #9daab3;
+    font-weight: bold;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.product-card {
+    width: 100%;
+}
+
+.product-info img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product-title,
+.product-calories {
+    display: none;
+}
+
+.footer {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+}
+
+.contacts a {
+    color: #7896b2;
+}
+
+
+/*Планшетна версія*/
+
+@media (min-width: 730px) and (max-width: 1200px) {
+
+    .header h1 {
+        font-size: 40px;
+        margin: 10px 0 20px;
+    }
+
+    .catalog-layout {
+        display: block;
+    }
+    
+    .filters {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .filter-options {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .filter-options label {
+        min-height: 40px;
+        font-size: 15px;
+    }
+
+    .calorie-filter {
+        display: none;
+    }
+
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .product-card {
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #dce0e3;
+        border-radius: 4px;
+        background-color: #f5f6f7;
+        transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+    .product-card:hover {
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+        transform: translateY(-2px);
+    }
+
+    .product-info img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 0;
+    }
+
+    .product-title {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        padding: 8px 10px;
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .product-calories {
+        display: block;
+        margin-top: auto;
+        padding: 10px;
+        border-top: 1px solid #dce0e3;
+        font-size: 13px;
+        text-align: left;
+    }
+
+    .footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .contacts {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contacts a {
+        color: #7896b2;
+    }
+
+}
+
+
+/*Декстопна версія*/
+
+@media (min-width: 1201px) {
+
+    .page {
+        max-width: 1500px;
+        margin: 0 auto;
+    }
+
+    .header h1 {
+        font-size: 46px;
+        margin: 10px 0 25px;
+    }
+
+    .catalog-layout {
+        display: grid;
+        grid-template-columns: 1fr 190px;
+        grid-template-areas: "products filters";
+        gap: 15px;
+        align-items: start;
+    }
+
+    .products {
+        grid-area: products;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .product-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        border: 1px solid #dce0e3;
+        border-radius: 4px;
+        background-color: #f5f6f7;
+        transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+    .product-card:hover {
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+        transform: translateY(-2px);
+    }
+
+    .product-info {
+        display: flex;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .product-info img {
+        width: 45%;
+        height: 170px;
+        object-fit: contain;
+        object-position: top;
+        border-radius: 0;
+    }
+
+    .product-title {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        padding: 5px;
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .product-calories {
+        display: block;
+        padding: 10px;
+        border-top: 1px solid #dce0e3;
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .filters {
+        grid-area: filters;
+        display: block;
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #dce0e3;
+        border-radius: 4px;
+        background-color: #f5f6f7;
+    }
+
+    .calorie-filter {
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .filter-title {
+        font-size: 15px;
+        font-weight: bold;
+        margin: 0 0 15px;
+        text-align: center;
+    }
+
+    .calorie-slider {
+        position: relative;
+        display: flex;
+        align-items: center;
+        height: 20px;
+        margin: 10px 5px;
+    }
+
+    .slider-line {
+        width: 100%;
+        height: 4px;
+        background-color: #bfc7ce;
+        border-radius: 4px;
+    }
+
+    .slider-point {
+        position: absolute;
+        top: 50%;
+        width: 14px;
+        height: 14px;
+        border: 2px solid white;
+        border-radius: 50%;
+        background-color: #7896b2;
+        transform: translateY(-50%);
+    }
+
+    .point-left {
+        left: 0;
+    }
+
+    .point-right {
+        right: 0;
+    }
+
+    .calorie-value {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .filter-options {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .filter-options label {
+        min-height: 35px;
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .footer {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+        font-size: 14px;
+    }
+    
+    .contacts {
+        display: flex;
+        flex-direction: row;
+        gap: 8px;
+    }
+
+    .contacts a {
+        color: #7896b2;
+    }
+}
+
+#filter-cake:checked ~ .products .product-card:not([data-category~="cake"]) {
+    filter: grayscale(100%);
+}
+
+#filter-pie:checked ~ .products .product-card:not([data-category~="pie"]) {
+    filter: grayscale(100%);
+}
+
+#filter-roll:checked ~ .products .product-card:not([data-category~="roll"]) {
+    filter: grayscale(100%);
+}
+
+#filter-pastry:checked ~ .products .product-card:not([data-category~="pastry"]) {
+    filter: grayscale(100%);
+}
+
+#filter-baking:checked ~ .products .product-card:not([data-category~="baking"]) {
+    filter: grayscale(100%);
+}
